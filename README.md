@@ -3,38 +3,15 @@
 ## Create Project Folder and Environment Setup
 
 ```bash
-# Create a new project folder
-mkdir <project_folder_name>
-
-# Move into the project folder
-cd <project_folder_name>
-
-# Open the folder in VS Code
-code .
-
-# Create a new Conda environment with Python 3.10
-conda create -p <env_name> python=3.10 -y
-
-# Activate the environment (use full path to the environment)
-conda activate <path_of_the_env>
-
-# Install dependencies from requirements.txt
+# Create conda environment and then import dependencies
+conda create -n doc_portal_demo python=3.11  
+conda activate doc_portal_demo
 pip install -r requirements.txt
 
-# Initialize Git
-git init
+# rename .env.copy to .env and add your API keys
+mv .env.copy .env
 
-# Stage all files
-git add .
-
-# Commit changes
-git commit -m "<write your commit message>"
-
-# Push to remote (after adding remote origin)
-git push
-
-# Cloning the repository
-git clone https://github.com/sunnysavita10/document_portal.git
+# Run the application
 ```
 ## Minimum Requirements for the Project
 
