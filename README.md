@@ -11,7 +11,10 @@ pip install -r requirements.txt
 # rename .env.copy to .env and add your API keys
 mv .env.copy .env
 
-# Run the application
+## Run the application
+uvicorn api.main:app --host 0.0.0.0 --port 8080 --reload
+
+## API docs available at: http://localhost:8080/docs
 ```
 ## Minimum Requirements for the Project
 

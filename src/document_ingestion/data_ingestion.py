@@ -176,6 +176,8 @@ class DocHandler:
     """
     PDF save + read (page-wise) for analysis.
     """
+    
+    # during init it will create a folder data/document_analysis/session_id
     def __init__(self, data_dir: Optional[str] = None, session_id: Optional[str] = None):
         self.data_dir = data_dir or os.getenv("DATA_STORAGE_PATH", os.path.join(os.getcwd(), "data", "document_analysis"))
         self.session_id = session_id or generate_session_id("session")
