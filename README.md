@@ -16,6 +16,17 @@ uvicorn api.main:app --host 0.0.0.0 --port 8080 --reload
 
 ## API docs available at: http://localhost:8080/docs
 ```
+
+
+## Dockerize the Application
+
+```bash
+# create a docker image
+docker build -t document-portal-system .
+
+# run the docker image
+docker run -d -p 8093:8080 --name document-portal-container document-portal-system
+```
 ## Minimum Requirements for the Project
 
 ### LLM Models
